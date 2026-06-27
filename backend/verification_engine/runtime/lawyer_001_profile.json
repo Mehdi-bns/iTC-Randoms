@@ -1,0 +1,10 @@
+{
+  "id": "lawyer_001",
+  "name": "Ahmed Benali",
+  "profession": "Lawyer",
+  "specialty": "Legal Profession",
+  "metadata": {},
+  "documents": [
+    "c:/Users/Lenovo/Desktop/tree/verification_engine/documents/lawyer_certificate.pdf"
+  ]
+}

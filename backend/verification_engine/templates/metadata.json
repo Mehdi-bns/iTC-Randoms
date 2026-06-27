@@ -1,0 +1,109 @@
+{
+  "template_name": "Certificate of Professional Competence for the Legal Profession",
+  "template_name_ar": "شهادة الكفاءة المهنية للمحاماة",
+  "issuing_institution": "University of Algiers 1",
+  "issuing_institution_ar": "جامعة الجزائر 1",
+  "faculty": "Faculty of Law",
+  "faculty_ar": "كلية الحقوق",
+
+  "mandatory_keywords": [
+    "UNIVERSITY OF ALGIERS",
+    "جامعة الجزائر",
+    "كلية الحقوق",
+    "شهادة الكفاءة المهنية للمحاماة",
+    "المحاماة",
+    "91/04",
+    "222/91",
+    "97/03/08",
+    "Certificat délivré à"
+  ],
+
+  "mandatory_fields": [
+    "candidate_name",
+    "birth_date",
+    "birth_place",
+    "certificate_date",
+    "faculty_number"
+  ],
+
+  "expected_layout": {
+    "header_region": {
+      "description": "University name in Arabic and French with scales of justice logo, centered at top",
+      "elements": ["university_name_ar", "university_name_fr", "faculty_name_ar", "logo"]
+    },
+    "title_region": {
+      "description": "Certificate title in large Arabic calligraphy below header",
+      "elements": ["certificate_title_ar"]
+    },
+    "legal_references_region": {
+      "description": "Three lines of legal references citing law 91/04, decree 222/91, and decision 97/03/08",
+      "elements": ["law_91_04", "decree_222_91", "decision_97_03_08"]
+    },
+    "body_region": {
+      "description": "Central area with candidate name, birth date/place, faculty reference number, and certification statement",
+      "elements": ["candidate_info", "faculty_number", "certification_text"]
+    },
+    "footer_left": {
+      "description": "French section: Certificat délivré à with Nom, Prénom, Date et lieu de naissance, Spécialité fields",
+      "elements": ["french_certificate_section"]
+    },
+    "footer_right": {
+      "description": "Arabic section: Department head and committee signatures with official stamps",
+      "elements": ["signature_department_head", "signature_committee_president"]
+    }
+  },
+
+  "expected_stamps": {
+    "count_minimum": 2,
+    "locations": ["bottom_left", "bottom_right"],
+    "colors": ["red"],
+    "descriptions": [
+      "Red circular official stamp near department head signature (bottom-left area)",
+      "Red circular official stamp near committee president signature (bottom-right area)"
+    ]
+  },
+
+  "expected_signatures": {
+    "count_minimum": 2,
+    "locations": ["bottom_left", "bottom_right"],
+    "descriptions": [
+      "Dean of the Faculty of Law signature (عميد كلية الحقوق)",
+      "Head of the Professional Competence Department signature (رئيس قسم الكفاءة المهنية للمحاماة)"
+    ]
+  },
+
+  "legal_references": [
+    {
+      "id": "law_91_04",
+      "description": "Law 91/04 dated 8 January 1991 organizing the legal profession",
+      "text_ar": "القانون 91/04 المؤرخ في 8 يناير 1991 المتضمن تنظيم مهنة المحاماة"
+    },
+    {
+      "id": "decree_222_91",
+      "description": "Executive Decree 222/91 dated 14 July 1991 organizing training for legal competence",
+      "text_ar": "المرسوم التنفيذي 222/91 المؤرخ في 14 جويلية 1991 المتضمن تنظيم التكوين قصد الحصول على شهادة الكفاءة المهنية للمحاماة"
+    },
+    {
+      "id": "decision_97_03_08",
+      "description": "Ministerial decision dated 08/03/97 organizing training for legal competence",
+      "text_ar": "القرار الوزاري المشترك الصادر في 97/03/08 المتعلق بتنظيم التكوين قصد الحصول على شهادة الكفاءة المهنية للمحاماة"
+    }
+  ],
+
+  "interview_context": {
+    "domain": "Algerian Law",
+    "profession": "Lawyer",
+    "topics_for_questions": [
+      "Algerian civil law and code of civil procedure",
+      "Algerian criminal law and code of criminal procedure",
+      "Algerian commercial law",
+      "Constitutional law of Algeria",
+      "Lawyer ethics and professional conduct in Algeria",
+      "Structure of the Algerian judicial system (courts, tribunals, Supreme Court)",
+      "Roles and responsibilities of lawyers under Law 91/04",
+      "Training requirements for the CAPA (Certificate of Professional Competence for Law)",
+      "Bar association membership and regulations in Algeria",
+      "Legal procedures for filing cases in Algerian courts"
+    ]
+  }
+}

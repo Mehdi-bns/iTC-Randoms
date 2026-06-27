@@ -1,0 +1,46 @@
+# ===== Archives / bundles =====
+backend.zip
+*.zip
+
+# ===== Large model weights (re-downloadable; exceed GitHub 100MB limit) =====
+*.onnx
+voices-v1.0.bin
+backend/verification_engine/models/
+backend/verification_engine/runtime/reports/
+
+# ===== Python / Django backend =====
+backend/venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+db.sqlite3
+*.sqlite3
+.env
+.env.*
+!.env.example
+backend/media/
+
+# ===== Node / Vite frontend =====
+node_modules/
+Front-NCS/node_modules/
+Front-NCS/dist/
+dist/
+.vite/
+
+# ===== Logs =====
+*.log
+django-dev.log
+vite-*.log
+debug.log
+
+# ===== Editor / OS =====
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# ===== Claude / preview tooling =====
+.claude/launch.json

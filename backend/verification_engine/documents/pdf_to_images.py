@@ -1,0 +1,40 @@
+import os
+import logging
+
+logger = logging.getLogger(__name__)
+
+def pdf_to_images(pdf_paths, profile_id, output_dir):
+    """
+    Converts a list of PDF paths into PNG images.
+    Returns a list of dictionaries grouping images by document.
+    """
+    os.makedirs(output_dir, exist_ok=True)
+    results = []
+
+    for pdf_path in pdf_paths:
+        doc_name = os.path.basename(pdf_path).replace(".pdf", "")
+        logger.info(f"Converting {doc_name}.pdf ...")
+        
+        try:
+            import fitz
+            doc = fitz.open(pdf_path)
+        except Exception as e:
+            logger.error(f"Failed to open {pdf_path}: {e}")
+            continue
+            
+        paths = []
+        for i, page in enumerate(doc):
+            # 200 DPI
+            mat = fitz.Matrix(200 / 72, 200 / 72)
+            pix = page.get_pixmap(matrix=mat)
+            
+            out_path = os.path.join(output_dir, f"{doc_name}_page_{i}.png")
+            pix.save(out_path)
+            paths.append(out_path)
+            
+        results.append({
+            "doc_name": doc_name,
+            "pages": paths
+        })
+        
+    return results
